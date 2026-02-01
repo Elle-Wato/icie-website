@@ -1,0 +1,49 @@
+/* Import Google Fonts for Inter (modern, readable font) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Tailwind CSS directives - these must come after imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global overrides for ICIE theme */
+body {
+  font-family: 'Inter', sans-serif; /* Custom font for better readability */
+  margin: 0;
+  padding: 0;
+  background-color: #F5F5F5; /* Neutral background to match ICIE theme */
+  color: #213547; /* Default text color for light mode */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Optional: Ensure links and buttons inherit theme colors */
+a {
+  color: #4A90E2; /* ICIE blue for links */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #2D5A27; /* ICIE green on hover */
+}
+
+button {
+  background-color: #FF9800; /* ICIE warm for buttons */
+  color: #1B3A2E; /* Dark text */
+  border: none;
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #FFC107; /* Lighter warm on hover */
+}
+
+button:focus {
+  outline: 2px solid #4A90E2; /* Accessible focus ring */
+}
