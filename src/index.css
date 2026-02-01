@@ -9,11 +9,12 @@
 /* Global overrides for ICIE theme */
 body {
   font-family: 'Inter', sans-serif; /* Custom font for better readability */
+  font-size: 16px; /* Base size for scaling */
+  line-height: 1.5;
   margin: 0;
   padding: 0;
   background-color: #F5F5F5; /* Neutral background to match ICIE theme */
   color: #213547; /* Default text color for light mode */
-  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -46,4 +47,38 @@ button:hover {
 
 button:focus {
   outline: 2px solid #4A90E2; /* Accessible focus ring */
+}
+
+/* Mobile-first media queries for responsiveness */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Smaller text on tablets/mobile */
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+  .card {
+    padding: 1rem; /* Adjust card padding if using classes */
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 12px; /* Even smaller on very small screens */
+  }
+  h1 {
+    font-size: 1.75rem;
+  }
+  .grid-responsive {
+    grid-template-columns: 1fr !important; /* Force single column for grids */
+  }
+}
+
+/* Ensure touch targets are large for mobile accessibility */
+button, a, .clickable {
+  min-height: 44px;
+  min-width: 44px;
 }
