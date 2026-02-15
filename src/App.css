@@ -308,3 +308,38 @@
     font-size: 2rem;
   }
 }
+
+/* Blog Image Fixes for Mobile */
+@media (max-width: 640px) {
+  /* Ensure images don't overflow on small screens */
+  .blog-card-image {
+    max-height: 200px;
+    object-fit: cover;
+  }
+  
+  /* Prevent horizontal scroll */
+  body {
+    overflow-x: hidden;
+  }
+  
+  /* Adjust container padding on mobile */
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Line clamp utilities (if not using Tailwind) */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
