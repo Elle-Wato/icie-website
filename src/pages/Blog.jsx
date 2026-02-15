@@ -58,7 +58,7 @@ const Blog = () => {
         transition={{ duration: 0.8 }}
         className="bg-gradient-to-r from-icie-green via-icie-blue to-icie-light-green text-white py-16 text-center"
       >
-        <h1 className="text-5xl font-bold mb-4 drop-shadow-lg">ICIE Blog</h1>
+        <h1 className="text-5xl font-bold mb-4 drop-shadow-lg">IRST Blog</h1>
         <p className="text-xl max-w-2xl mx-auto leading-relaxed">
           Stay updated on our initiatives in WASH, Health, Education, and Social Welfare. Discover stories of community impact and resilience.
         </p>
