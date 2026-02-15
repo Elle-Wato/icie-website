@@ -28,10 +28,10 @@ const Header = () => {
           <Link to="/" style={{ textDecoration: 'none', color: 'white', display: 'flex', alignItems: 'center', transition: 'opacity 0.3s' }} onMouseOver={(e) => e.target.style.opacity = '0.8'} onMouseOut={(e) => e.target.style.opacity = '1'}>
             <img
               src="/images/logo.png"
-              alt="ICIE Logo - ISIOLO COMMUNITY EMPOWERMENT INITIATIVE"
+              alt="Isiolo Resilience and Social Transformation CBO Logo"
               style={{ height: isMobile ? '60px' : '80px', width: 'auto', marginRight: isMobile ? '0.5rem' : '1rem' }}
             />
-            <span style={{ fontSize: isMobile ? '1.25rem' : '1.5rem', fontWeight: 'bold' }}>ICIE</span>
+            <span style={{ fontSize: isMobile ? '1.25rem' : '1.5rem', fontWeight: 'bold' }}>IRST</span>
           </Link>
           
           {/* Navigation Links */}

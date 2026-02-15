@@ -11,7 +11,7 @@ const Hero = () => (
       transition={{ duration: 0.8 }}
       style={{ position: 'relative', fontSize: '3rem', fontWeight: 'bold', marginBottom: '1.5rem', textShadow: '2px 2px 4px rgba(0,0,0,0.5)', maxWidth: '800px', margin: '0 auto 1.5rem' }}
     >
-      ISIOLO COMMUNITY EMPOWERMENT INITIATIVE [ICIE]
+      ISIOLO RESILIENCE AND SOCIAL TRANSFORMATION CBO
     </motion.h1>
     <motion.p
       initial={{ y: 50, opacity: 0 }}
